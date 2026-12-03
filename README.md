@@ -1,31 +1,32 @@
-# Nexus Edge AI — extraits techniques
+# Nexus Edge AI
 
-Nexus Edge AI est une application Android de saisie intelligente pensée pour les usages de terrain. Elle explore notamment la saisie vocale, la préparation de rapports, l’analyse d’images et le fonctionnement hors ligne.
+### Une saisie intelligente pour le terrain
 
-Ce dépôt de présentation contient **deux extraits de code Kotlin**, issus d’une version de développement du 16 octobre 2026. Ils illustrent des aspects limités du projet ; ils ne constituent ni une application complète, ni une démonstration exécutable autonome.
+Nexus Edge AI est une application Android conçue pour aider les professionnels à enregistrer et exploiter les informations d’intervention. Partie d’un besoin réel de timbrage, elle évolue vers une saisie multimodale et constitue une application annexe envisagée dans l’écosystème Nexus IA.
 
-## Extraits présentés
+**État :** application fonctionnelle en développement ; les essais terrain et certains ajustements de l’identification biométrique restent à réaliser.
 
-### Validation d’un rapport importé
+## Fonctions
 
-[`ReportImportPolicy.kt`](extraits/ReportImportPolicy.kt) montre une étape de préparation d’un objet JSON : vérification de la présence d’au moins un champ attendu, contrôle de l’identifiant et des durées, puis marquage de l’import. Le fichier utilise `org.json` et dépend de son environnement d’intégration.
+- Saisie vocale et préparation de rapports à partir des observations.
+- Analyse de photos : description et comparaison avant / après.
+- IA multimodale et approche hors ligne ; disponibilité de chaque fonction à confirmer selon le modèle et l’appareil.
+- Échanges et protections des données étudiés pour des environnements de terrain.
 
-Il s’agit d’une validation partielle, pas d’une garantie que tout rapport importé est sûr ou complet.
+## Vision
 
-### Disponibilité de la reconnaissance vocale
+Un ensemble d’outils sur mesure, exploitables localement lorsque possible, au service des professionnels et de la maîtrise des données. Nexus Edge AI représente une première application ; Nexus IA est la plateforme industrielle envisagée. Cette approche vise à offrir une alternative aux services exclusivement hébergés, sans présumer qu’aucune connexion externe ne sera jamais nécessaire.
 
-[`SpeechAvailability.kt`](extraits/SpeechAvailability.kt) représente plusieurs états possibles de disponibilité des modèles vocaux et prépare un libellé récapitulatif. Cet extrait ne contient pas le moteur vocal ni le code d’interface.
+## Aperçu technique
 
-## Ce qui n’est pas inclus
+La revue statique d’une version Android du 16 octobre 2026 a relevé SQLCipher, Android Keystore, AES-GCM, HTTPS et libsignal ; elle a également identifié des éléments BLE, des configurations WireGuard et des préclés Kyber. Leur présence dans le code ne démontre pas, à elle seule, le bon fonctionnement de bout en bout ni la sécurité de toutes les versions et tous les scénarios. Les tests terrain restent à mener.
 
-L’application, son interface et son design, les modèles d’IA, l’intégration Android complète, les autres modules, les données utilisateur et les secrets ne sont pas inclus. Les extraits sont présentés pour lecture ; aucun test d’exécution n’a été effectué dans ce dépôt.
+[Voir les deux extraits](extraits/)
 
-## État du projet
-
-Nexus Edge AI est en développement. Des essais sur le terrain et des ajustements de l’identification biométrique restent à réaliser. Les extraits ci-dessus proviennent d’une version datée et ne représentent pas nécessairement l’état le plus récent de l’application.
+Les extraits Kotlin sont isolés et ne constituent pas l’application ; aucun code d’interface, modèle complet ou donnée client n’est inclus. Avant diffusion, les droits et licences des éléments repris doivent être vérifiés.
 
 ## Contact
 
-[Prénom Nom] · [Adresse e-mail]
+**Amador Perez** · Perezamador1234@gmail.com
 
-Disponible pour échanger sur des projets d’IA et de logiciels destinés aux professionnels de terrain.
+Ouvert aux échanges avec les entreprises intéressées par des solutions d’IA et des logiciels industriels sur mesure.
