@@ -18,7 +18,7 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 ## Application previews
 
 ### Intervention and time tracking
-<img src="markup_17223.png" width="300" alt="Intervention overview" /> <img src="markup_17226.png" width="300" alt="Intervention time tracking" />
+<img src="markup_17223.png" width="300" alt="Intervention overview" />  <img src="markup_17226.png" width="300" align="top" alt="Intervention time tracking" />
 
 ### Voice, correction and photo analysis
 <img src="markup_17193.png" width="300" alt="Voice note and translation" /> <img src="markup_17194.png" width="300" alt="Photo analysis" />
