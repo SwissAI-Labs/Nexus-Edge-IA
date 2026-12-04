@@ -99,8 +99,8 @@ This repository contains [isolated Kotlin excerpts](extraits/), not the complete
 ## Technical documentation
 
 - [Technical white paper — English](Nexus_Edge_AI_Technical_White_Paper_EN.pdf)
-- [Livre blanc technique — français, V2](Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf)
-- [Technical presentation — English, V1](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf)
+- [Livre blanc technique — français](Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf)
+- [Technical presentation — English](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf)
 - [Dossier technique — français](Nexus_Edge_IA_Dossier_Technique_FR.pdf)
 
 ## Presentations
