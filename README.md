@@ -39,7 +39,7 @@ Capture a note and choose a correction style or translation language. On-device 
 
 Attach photos and documents and review image analysis before its result is added to the report.
 
-<img src="Screenshot_20261204-160957.png" width="300" align="top" alt="Photo attachment" /> <img src="Screenshot_20261204-161234.png" width="300" align="top" alt="Photo preview" /> <img src="Screenshot_20261204-161247.png" width="300" align="top" alt="Photo analysis in progress" />
+<img src="Screenshot_20261204-161234.png" width="300" align="top" alt="Photo preview" /> <img src="Screenshot_20261204-161247.png" width="300" align="top" alt="Photo analysis in progress" />
 
 <img src="Screenshot_20261204-161009.png" width="300" align="top" alt="Photo analysis options" /> <img src="markup_17194.png" width="300" align="top" alt="Photo analysis example" />
 
