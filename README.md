@@ -1,31 +1,41 @@
 ![Nexus logo](nexus-logo.svg)
 
-# Nexus Edge AI
+# Nexus Edge IA
 
-### Intelligent field data capture, built for offline work
+### Swiss-developed, sovereign field intelligence
 
-Nexus Edge AI is an Android application developed around a real field need: capturing intervention time and turning observations into structured information. It combines voice, images and on-device AI as an application envisioned within the wider [Nexus IA](https://github.com/perezamador1234-art/Nexus-IA) ecosystem.
+Nexus Edge IA is an Android application developed in Switzerland for intelligent intervention tracking and data capture. Designed for local and offline use, it advances a vision of sovereign, tailor-made software as an alternative to the exclusively SaaS model. It is a companion to the [Nexus IA platform](https://github.com/perezamador1234-art/Nexus-IA).
 
 **Status:** a working application in development. Field trials and certain biometric identification adjustments remain to be completed.
 
 ## Field workflows
 
-- Intervention and task time tracking.
-- Voice notes and automatically generated intervention reports.
-- Offline text correction and translation, with availability depending on the device and installed models.
-- Image recognition and before-and-after comparison.
-- Structured records for work performed, supplies, unexpected events and safety.
+- Track intervention and task time.
+- Record voice notes, correct and translate text offline, subject to device and model availability.
+- Analyse images and compare before-and-after photos.
+- Generate an AI-written intervention report automatically when the intervention ends.
 
 ## Application previews
 
-### Interventions and time tracking
-<img src="markup_17192.png" width="300" alt="Intervention screen" /> <img src="markup_17200.png" width="300" alt="Time tracking" />
+### Intervention and time tracking
+<img src="markup_17223.png" width="300" alt="Intervention overview" /> <img src="markup_17226.png" width="300" alt="Intervention time tracking" />
 
 ### Voice, correction and photo analysis
-<img src="markup_17193.png" width="300" alt="Voice note, correction and translation" /> <img src="markup_17194.png" width="300" alt="AI photo analysis options" />
+<img src="markup_17193.png" width="300" alt="Voice note and translation" /> <img src="markup_17194.png" width="300" alt="Photo analysis" />
 
-### Example intervention report
-<img src="Screenshot_20261203-220032.png" width="300" alt="Example report context" /> <img src="Screenshot_20261203-220105.png" width="300" alt="Example generated summary" />
+### Report automatically generated and written with AI at the end of the intervention
+
+**Intervention context and beginning of the summary**
+
+<img src="Screenshot_20261203-220032.png" width="300" alt="Report context" /> <img src="Screenshot_20261203-220105.png" width="300" alt="Beginning of generated summary" />
+
+**End of summary and key points**
+
+<img src="Screenshot_20261203-220117.png" width="300" alt="End of generated summary" />
+
+**Examples of notes recorded during the intervention**
+
+<img src="Screenshot_20261203-220038.png" width="300" alt="Work, materials and unexpected events" /> <img src="Screenshot_20261203-220042.png" width="300" alt="Safety and intervention notes" />
 
 ## Technical overview
 
