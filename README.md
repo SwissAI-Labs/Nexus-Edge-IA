@@ -6,9 +6,13 @@
 
 ### Swiss-developed, sovereign field intelligence
 
-Nexus Edge IA is an Android application developed in Switzerland for intelligent intervention tracking and data capture. Designed for local and offline use, it advances a vision of sovereign, tailor-made software as an alternative to the exclusively SaaS model. It is a companion to the [Nexus IA platform](https://github.com/perezamador1234-art/Nexus-IA).
+Nexus Edge IA is an Android application developed in Switzerland for intelligent intervention tracking and data capture. Designed for local and offline use, it advances a vision of sovereign, tailor-made software as an alternative to the exclusively SaaS model. It is a companion to the [Nexus IA platform](https://github.com/SwissAI-Labs/Nexus-IA).
 
-**Status:** a working application in development. Field trials and certain biometric identification adjustments remain to be completed.
+**Status:** a working Android application in development. The developer has already carried out functional tests. On-site company trials, report transmission over the Bluetooth mesh network and synchronization still need to be verified. Certain biometric identification adjustments remain to be completed.
+
+**For field teams:** intervention time tracking · voice notes and AI-assisted text · photos and documents · reports · offline-oriented use.
+
+[Watch the demonstration](#offline-demonstration) · [Project status](#project-status-and-next-steps) · [Technical documents](#technical-documentation) · [Contact](#contact)
 
 ## Built for work in the field
 
@@ -25,7 +29,11 @@ The interface is designed around practical field actions: selecting a task, star
 
 ## Offline demonstration
 
-[Watch the offline demonstration video](Nexus-Edge-offline-demo.mp4) — a field workflow shown in airplane mode.
+See the application running in airplane mode in this device demonstration. The recording illustrates the interface and offline-oriented workflow; it is not an on-site company trial.
+
+[<img src="Screenshot_20261204-152849.png" width="220" alt="Nexus Edge IA demonstration preview" />](Nexus-Edge-offline-demo.mp4)
+
+**[▶ Watch the offline demonstration](Nexus-Edge-offline-demo.mp4)**
 
 ## Application previews
 
@@ -37,8 +45,8 @@ Keeping the task and timing information together helps relate recorded work to t
 
 | | |
 |:---:|:---:|
-| <img src="Screenshot_20261204-152849.png" width="300" align="top" alt="Intervention overview" /> | <img src="Screenshot_20261204-152904.png" width="300" align="top" alt="Client and intervention selection" /> |
-| <img src="Screenshot_20261204-152914.png" width="300" align="top" alt="Task selection" /> | <img src="markup_17226.png" width="300" align="top" alt="Intervention time tracking" /> |
+| <img src="Screenshot_20261204-152849.png" width="300" alt="Intervention overview" /><br/><sub>Intervention overview</sub> | <img src="Screenshot_20261204-152904.png" width="300" alt="Client and intervention selection" /><br/><sub>Client and intervention selection</sub> |
+| <img src="Screenshot_20261204-152914.png" width="300" alt="Task selection" /><br/><sub>Task selection</sub> | <img src="markup_17226.png" width="300" alt="Intervention time tracking" /><br/><sub>Intervention time tracking</sub> |
 
 ### Voice notes, AI correction and translation
 
@@ -48,9 +56,9 @@ Correction styles offer different levels of editing, from light spelling and phr
 
 | | |
 |:---:|:---:|
-| <img src="Screenshot_20261204-152924.png" width="300" align="top" alt="General note" /> | <img src="Screenshot_20261204-152951.png" width="300" align="top" alt="Correction styles" /> |
-| <img src="Screenshot_20261204-152958.png" width="300" align="top" alt="Translation languages" /> | <img src="markup_17193.png" width="300" align="top" alt="Voice note and translation" /> |
-| <img src="Screenshot_20261203-220038.png" width="300" align="top" alt="Work, materials and unexpected events notes" /> | <img src="Screenshot_20261203-220042.png" width="300" align="top" alt="Safety and intervention notes" /> |
+| <img src="Screenshot_20261204-152924.png" width="300" alt="General note" /><br/><sub>General note</sub> | <img src="Screenshot_20261204-152951.png" width="300" alt="Correction styles" /><br/><sub>Correction styles</sub> |
+| <img src="Screenshot_20261204-152958.png" width="300" alt="Translation languages" /><br/><sub>Translation languages</sub> | <img src="markup_17193.png" width="300" alt="Voice note and translation" /><br/><sub>Voice note and translation</sub> |
+| <img src="Screenshot_20261203-220038.png" width="300" alt="Work, materials and unexpected events notes" /><br/><sub>Work, materials and unexpected events notes</sub> | <img src="Screenshot_20261203-220042.png" width="300" alt="Safety and intervention notes" /><br/><sub>Safety and intervention notes</sub> |
 
 ### Photos and on-device analysis
 
@@ -60,8 +68,8 @@ The example below illustrates the sequence from the attached photo to analysis i
 
 | | |
 |:---:|:---:|
-| <img src="Screenshot_20261204-161234.png" width="300" align="top" alt="Photo preview" /> | <img src="Screenshot_20261204-161247.png" width="300" align="top" alt="Photo analysis in progress" /> |
-| <img src="Screenshot_20261204-161009.png" width="300" align="top" alt="Photo analysis options" /> | <img src="markup_17194.png" width="300" align="top" alt="Photo analysis example" /> |
+| <img src="Screenshot_20261204-161234.png" width="300" alt="Photo preview" /><br/><sub>Photo preview</sub> | <img src="Screenshot_20261204-161247.png" width="300" alt="Photo analysis in progress" /><br/><sub>Photo analysis in progress</sub> |
+| <img src="Screenshot_20261204-161009.png" width="300" alt="Photo analysis options" /><br/><sub>Photo analysis options</sub> | <img src="markup_17194.png" width="300" alt="Photo analysis example" /><br/><sub>Photo analysis example</sub> |
 
 ### Intervention history and reporting
 
@@ -71,9 +79,9 @@ The intervention history provides access to previous records. At the end of the 
 
 | | |
 |:---:|:---:|
-| <img src="Screenshot_20261204-153009.png" width="300" align="top" alt="Intervention history" /> | <img src="Screenshot_20261204-153022.png" width="300" align="top" alt="Completed intervention" /> |
-| <img src="Screenshot_20261204-153033.png" width="300" align="top" alt="Report and approval" /> | <img src="Screenshot_20261204-153038.png" width="300" align="top" alt="Schedule and time" /> |
-| <img src="Screenshot_20261204-153042.png" width="300" align="top" alt="Missing materials" /> | <img src="Screenshot_20261204-153052.png" width="300" align="top" alt="Site issues" /> |
+| <img src="Screenshot_20261204-153009.png" width="300" alt="Intervention history" /><br/><sub>Intervention history</sub> | <img src="Screenshot_20261204-153022.png" width="300" alt="Completed intervention" /><br/><sub>Completed intervention</sub> |
+| <img src="Screenshot_20261204-153033.png" width="300" alt="Report and approval" /><br/><sub>Report and approval</sub> | <img src="Screenshot_20261204-153038.png" width="300" alt="Schedule and time" /><br/><sub>Schedule and time</sub> |
+| <img src="Screenshot_20261204-153042.png" width="300" alt="Missing materials" /><br/><sub>Missing materials</sub> | <img src="Screenshot_20261204-153052.png" width="300" alt="Site issues" /><br/><sub>Site issues</sub> |
 
 ### Report automatically generated and written with AI at the end of the intervention
 
@@ -83,12 +91,22 @@ The report brings the intervention context and recorded observations into a stru
 
 | | |
 |:---:|:---:|
-| <img src="Screenshot_20261203-220032.png" width="300" align="top" alt="Report context" /> | <img src="Screenshot_20261203-220105.png" width="300" align="top" alt="Beginning of generated summary" /> |
-| <img src="Screenshot_20261203-220117.png" width="300" align="top" alt="End of generated summary" /> |  |
+| <img src="Screenshot_20261203-220032.png" width="300" alt="Report context" /><br/><sub>Report context</sub> | <img src="Screenshot_20261203-220105.png" width="300" alt="Beginning of generated summary" /><br/><sub>Beginning of generated summary</sub> |
+| <img src="Screenshot_20261203-220117.png" width="300" alt="End of generated summary" /><br/><sub>End of generated summary</sub> |  |
 
 ## Offline-first approach
 
 The application is designed for situations where a technician cannot rely on a continuous connection. The demonstration above shows a field workflow with airplane mode enabled. Offline AI functions depend on the device and the models available on it; the demonstration should not be taken as proof that every integration or feature works offline in every configuration.
+
+## Project status and next steps
+
+- **Working application:** the developer reports that core functionality has already been tested; the demonstration above shows the app running on a device.
+- **To verify:** report transmission over the Bluetooth mesh network and subsequent synchronization. These should be checked with representative devices and network conditions.
+- **Field validation:** a future trial with a company, on a real site, will assess the workflow in operational conditions. Biometric identification adjustments also remain to be completed.
+
+## Tailored deployment and development
+
+Nexus Edge IA can be discussed as a basis for software adapted to an organisation's field work. Depending on requirements, future work could include company-specific intervention types, task lists and reporting templates; relevant languages and terminology; and connections to existing business tools. Deployment, integrations and data-handling choices would be defined and tested for each project. These adaptations are possibilities, not a claim that every integration is already available.
 
 ## Technical overview
 
@@ -98,18 +116,15 @@ This repository contains [isolated Kotlin excerpts](extraits/), not the complete
 
 ## Technical documentation
 
-- [Technical white paper — English](Nexus_Edge_AI_Technical_White_Paper_EN.pdf)
-- [Livre blanc technique — français](Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf)
-- [Technical presentation — English](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf)
-- [Dossier technique — français](Nexus_Edge_IA_Dossier_Technique_FR.pdf)
-
-## Presentations
-
-- [Technical presentation in English](NexusEdge-Technical-Presentation.pdf)
-- [Technical presentation in French](NexusEdge-Presentation-Technique.pdf)
+| Document | English | Français |
+| --- | --- | --- |
+| Technical white paper / Livre blanc | [English](Nexus_Edge_AI_Technical_White_Paper_EN.pdf) | [Français](Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf) |
+| Technical presentation / Présentation technique | [English](NexusEdge-Technical-Presentation.pdf) | [Français](NexusEdge-Presentation-Technique.pdf) |
+| Additional English technical presentation | [English](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf) | — |
+| Dossier technique | — | [Français](Nexus_Edge_IA_Dossier_Technique_FR.pdf) |
 
 ## Contact
 
 **Amador Perez** · [Perezamador1234@gmail.com](mailto:Perezamador1234@gmail.com)
 
-Open to discussions with companies interested in custom industrial software and AI.
+Interested in a field trial or an application adapted to your organisation? Contact Amador to discuss your needs, operating environment and the next steps for a company trial.
