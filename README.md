@@ -120,8 +120,7 @@ This repository contains [isolated Kotlin excerpts](extraits/), not the complete
 | --- | --- | --- |
 | Technical white paper / Livre blanc | [English](Nexus_Edge_AI_Technical_White_Paper_EN.pdf) | [Français](Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf) |
 | Technical presentation / Présentation technique | [English](NexusEdge-Technical-Presentation.pdf) | [Français](NexusEdge-Presentation-Technique.pdf) |
-| Additional English technical presentation | [English](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf) | — |
-| Dossier technique | — | [Français](Nexus_Edge_IA_Dossier_Technique_FR.pdf) |
+| Functional and technical presentation / Dossier fonctionnel et technique | [English](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf) | [Français](Nexus_Edge_IA_Dossier_Technique_FR.pdf) |
 
 ## Contact
 
