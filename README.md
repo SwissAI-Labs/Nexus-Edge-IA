@@ -1,10 +1,10 @@
-![Nexus logo](nexus-logo.svg)
+<p align="center"><img src="nexus-logo.svg" width="130" alt="Nexus Edge logo" /></p>
 
-# Nexus Edge IA
+<h1 align="center">Nexus Edge IA</h1>
 
-![Swiss Made](https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge)
+<p align="center"><strong>Swiss-developed field intelligence for intervention teams</strong><br />Capture. Document. Report.</p>
 
-### Swiss-developed, sovereign field intelligence
+<p align="center"><img src="https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge" alt="Swiss Made" /> <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge" alt="Android" /> <img src="https://img.shields.io/badge/Approach-Offline--first-087E8B?style=for-the-badge" alt="Offline-first approach" /></p>
 
 Nexus Edge IA is an Android application developed in Switzerland for intelligent intervention tracking and data capture. Designed for local and offline use, it advances a vision of sovereign, tailor-made software as an alternative to the exclusively SaaS model. It is a companion to the [Nexus IA platform](https://github.com/SwissAI-Labs/Nexus-IA).
 
