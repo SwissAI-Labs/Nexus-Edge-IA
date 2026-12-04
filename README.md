@@ -23,15 +23,15 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 ### Voice, correction and photo analysis
 <img src="markup_17193.png" width="300" align="top" alt="Voice note and translation" /> <img src="markup_17194.png" width="300" alt="Photo analysis" />
 
+### Examples of notes recorded during the intervention
+
+<img src="Screenshot_20261203-220038.png" width="300" alt="Work, materials and unexpected events" /> <img src="Screenshot_20261203-220042.png" width="300" alt="Safety and intervention notes" />
+
 ### Report automatically generated and written with AI at the end of the intervention
 
 **Example of an AI-generated report: report details, beginning and end of the summary**
 
 <img src="Screenshot_20261203-220032.png" width="300" align="top" alt="Report context" /> <img src="Screenshot_20261203-220105.png" width="300" align="top" alt="Beginning of generated summary" /> <img src="Screenshot_20261203-220117.png" width="300" align="top" alt="End of generated summary" />
-
-**Examples of notes recorded during the intervention**
-
-<img src="Screenshot_20261203-220038.png" width="300" alt="Work, materials and unexpected events" /> <img src="Screenshot_20261203-220042.png" width="300" alt="Safety and intervention notes" />
 
 ## Technical overview
 
