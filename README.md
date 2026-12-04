@@ -1,32 +1,45 @@
+![Nexus logo](nexus-logo.svg)
+
 # Nexus Edge AI
 
-### Une saisie intelligente pour le terrain
+### Intelligent field data capture, built for offline work
 
-Nexus Edge AI est une application Android conçue pour aider les professionnels à enregistrer et exploiter les informations d’intervention. Partie d’un besoin réel de timbrage, elle évolue vers une saisie multimodale et constitue une application annexe envisagée dans l’écosystème Nexus IA.
+Nexus Edge AI is an Android application developed around a real field need: capturing intervention time and turning observations into structured information. It combines voice, images and on-device AI as an application envisioned within the wider [Nexus IA](https://github.com/perezamador1234-art/Nexus-IA) ecosystem.
 
-**État :** application fonctionnelle en développement ; les essais terrain et certains ajustements de l’identification biométrique restent à réaliser.
+**Status:** a working application in development. Field trials and certain biometric identification adjustments remain to be completed.
 
-## Fonctions
+## Field workflows
 
-- Saisie vocale et préparation de rapports à partir des observations.
-- Analyse de photos : description et comparaison avant / après.
-- IA multimodale et approche hors ligne ; disponibilité de chaque fonction à confirmer selon le modèle et l’appareil.
-- Échanges et protections des données étudiés pour des environnements de terrain.
+- Intervention and task time tracking.
+- Voice notes and automatically generated intervention reports.
+- Offline text correction and translation, with availability depending on the device and installed models.
+- Image recognition and before-and-after comparison.
+- Structured records for work performed, supplies, unexpected events and safety.
 
-## Vision
+## Application previews
 
-Un ensemble d’outils sur mesure, exploitables localement lorsque possible, au service des professionnels et de la maîtrise des données. Nexus Edge AI représente une première application ; Nexus IA est la plateforme industrielle envisagée. Cette approche vise à offrir une alternative aux services exclusivement hébergés, sans présumer qu’aucune connexion externe ne sera jamais nécessaire.
+### Interventions and time tracking
+<img src="markup_17192.png" width="300" alt="Intervention screen" /> <img src="markup_17200.png" width="300" alt="Time tracking" />
 
-## Aperçu technique
+### Voice, correction and photo analysis
+<img src="markup_17193.png" width="300" alt="Voice note, correction and translation" /> <img src="markup_17194.png" width="300" alt="AI photo analysis options" />
 
-La revue statique d’une version Android du 16 octobre 2026 a relevé SQLCipher, Android Keystore, AES-GCM, HTTPS et libsignal ; elle a également identifié des éléments BLE, des configurations WireGuard et des préclés Kyber. Leur présence dans le code ne démontre pas, à elle seule, le bon fonctionnement de bout en bout ni la sécurité de toutes les versions et tous les scénarios. Les tests terrain restent à mener.
+### Example intervention report
+<img src="Screenshot_20261203-220032.png" width="300" alt="Example report context" /> <img src="Screenshot_20261203-220105.png" width="300" alt="Example generated summary" />
 
-[Voir les deux extraits](extraits/)
+## Technical overview
 
-Les extraits Kotlin sont isolés et ne constituent pas l’application ; aucun code d’interface, modèle complet ou donnée client n’est inclus. Avant diffusion, les droits et licences des éléments repris doivent être vérifiés.
+A static review of an Android source snapshot dated 16 October 2026 identified SQLCipher, Android Keystore, AES-GCM, HTTPS and libsignal, alongside BLE, WireGuard configuration and Kyber pre-key components. Their presence alone does not establish end-to-end security or prove every feature works in every configuration. Field testing remains to be completed.
+
+This repository contains [isolated Kotlin excerpts](extraits/), not the complete application or its interface source. Rights and licences for reused material should be checked before redistribution.
+
+## Presentations
+
+- [Technical presentation in English](NexusEdge-Technical-Presentation.pdf)
+- [Technical presentation in French](NexusEdge-Presentation-Technique.pdf)
 
 ## Contact
 
-**Amador Perez** · Perezamador1234@gmail.com
+**Amador Perez** · [Perezamador1234@gmail.com](mailto:Perezamador1234@gmail.com)
 
-Ouvert aux échanges avec les entreprises intéressées par des solutions d’IA et des logiciels industriels sur mesure.
+Open to discussions with companies interested in custom industrial software and AI.
