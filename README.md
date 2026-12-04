@@ -25,11 +25,15 @@ Select a client, site, team and supervisor, then choose the work to perform and 
 
 <img src="Screenshot_20261204-152849.png" width="300" align="top" alt="Intervention overview" /> <img src="Screenshot_20261204-152904.png" width="300" align="top" alt="Client and intervention selection" /> <img src="Screenshot_20261204-152914.png" width="300" align="top" alt="Task selection" />
 
-### Voice notes and language assistance
+<img src="markup_17226.png" width="300" align="top" alt="Intervention time tracking" />
+
+### Voice notes, AI correction and translation
 
 Capture a note and choose a correction style or translation language. On-device features depend on compatible hardware and available models.
 
 <img src="Screenshot_20261204-152924.png" width="300" align="top" alt="General note" /> <img src="Screenshot_20261204-152951.png" width="300" align="top" alt="Correction styles" /> <img src="Screenshot_20261204-152958.png" width="300" align="top" alt="Translation languages" />
+
+<img src="markup_17193.png" width="300" align="top" alt="Voice note and translation" /> <img src="Screenshot_20261203-220038.png" width="300" align="top" alt="Work, materials and unexpected events notes" /> <img src="Screenshot_20261203-220042.png" width="300" align="top" alt="Safety and intervention notes" />
 
 ### Photos and on-device analysis
 
@@ -37,7 +41,7 @@ Attach photos and documents and review image analysis before its result is added
 
 <img src="Screenshot_20261204-160957.png" width="300" align="top" alt="Photo attachment" /> <img src="Screenshot_20261204-161234.png" width="300" align="top" alt="Photo preview" /> <img src="Screenshot_20261204-161247.png" width="300" align="top" alt="Photo analysis in progress" />
 
-<img src="Screenshot_20261204-161009.png" width="300" align="top" alt="Photo analysis options" />
+<img src="Screenshot_20261204-161009.png" width="300" align="top" alt="Photo analysis options" /> <img src="markup_17194.png" width="300" align="top" alt="Photo analysis example" />
 
 ### Intervention history and reporting
 
@@ -46,18 +50,6 @@ Review interventions and record travel, waiting, breaks, missing materials and s
 <img src="Screenshot_20261204-153009.png" width="300" align="top" alt="Intervention history" /> <img src="Screenshot_20261204-153022.png" width="300" align="top" alt="Completed intervention" /> <img src="Screenshot_20261204-153033.png" width="300" align="top" alt="Report and approval" />
 
 <img src="Screenshot_20261204-153038.png" width="300" align="top" alt="Schedule and time" /> <img src="Screenshot_20261204-153042.png" width="300" align="top" alt="Missing materials" /> <img src="Screenshot_20261204-153052.png" width="300" align="top" alt="Site issues" />
-
-## Existing examples
-
-### Intervention and time tracking
-<img src="markup_17223.png" width="300" alt="Intervention overview" />  <img src="markup_17226.png" width="300" align="top" alt="Intervention time tracking" />
-
-### Voice, correction and photo analysis
-<img src="markup_17193.png" width="300" align="top" alt="Voice note and translation" /> <img src="markup_17194.png" width="300" alt="Photo analysis" />
-
-### Examples of notes recorded during the intervention
-
-<img src="Screenshot_20261203-220038.png" width="300" alt="Work, materials and unexpected events" /> <img src="Screenshot_20261203-220042.png" width="300" alt="Safety and intervention notes" />
 
 ### Report automatically generated and written with AI at the end of the intervention
 
