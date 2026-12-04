@@ -10,6 +10,12 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 
 **Status:** a working application in development. Field trials and certain biometric identification adjustments remain to be completed.
 
+## Built for work in the field
+
+Technicians often have to reconstruct an intervention from separate notes, photos and timesheets after leaving a site. Nexus Edge IA brings these elements into a single mobile workflow: identify the job, record what happens as work progresses, and assemble the information needed for a clear intervention report.
+
+The interface is designed around practical field actions: selecting a task, starting a timer, dictating a note, attaching a photo and recording an unexpected event. The goal is to capture context when it is fresh and make it easier to communicate the work performed, the time spent and any follow-up required.
+
 ## Field workflows
 
 - Track intervention and task time.
@@ -25,7 +31,9 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 
 ### Intervention setup and task selection
 
-Select a client, site, team and supervisor, then choose the work to perform and start the intervention timer.
+An intervention starts with its operational context: client, site, team, supervisor and type of work. The technician can select activities such as preparation, assembly, inspection or waiting and use the timer to track the intervention as it unfolds.
+
+Keeping the task and timing information together helps relate recorded work to the right job and provides a basis for the time summary in the report.
 
 | | |
 |:---:|:---:|
@@ -34,7 +42,9 @@ Select a client, site, team and supervisor, then choose the work to perform and 
 
 ### Voice notes, AI correction and translation
 
-Capture a note and choose a correction style or translation language. On-device features depend on compatible hardware and available models.
+Field notes can be entered or dictated while the work is being carried out. The note interface brings together the text, audio controls, AI correction and translation, so an observation can be captured and refined without losing its context.
+
+Correction styles offer different levels of editing, from light spelling and phrasing adjustments to a more structured version. Translation options include English, French, German and Spanish. The operator remains responsible for checking that the resulting wording accurately reflects the work. On-device features depend on compatible hardware and available models.
 
 | | |
 |:---:|:---:|
@@ -44,7 +54,9 @@ Capture a note and choose a correction style or translation language. On-device 
 
 ### Photos and on-device analysis
 
-Attach photos and documents and review image analysis before its result is added to the report.
+Photos and documents add visual evidence to an intervention: a technician can attach an image, open it and request AI analysis. The progress screen identifies the selected analysis and indicates that its result will be checked before inclusion in the report.
+
+The example below illustrates the sequence from the attached photo to analysis in progress. Image interpretation should be reviewed in context, especially when details are unclear or the finding affects a technical decision.
 
 | | |
 |:---:|:---:|
@@ -53,7 +65,9 @@ Attach photos and documents and review image analysis before its result is added
 
 ### Intervention history and reporting
 
-Review interventions and record travel, waiting, breaks, missing materials and site issues before choosing the report status.
+The report workflow brings operational details together beyond the work itself. It includes travel, waiting and breaks, as well as missing tools or supplies, site issues and safety information. These details help explain delays and make the conditions of an intervention visible to the people reviewing it.
+
+The intervention history provides access to previous records. At the end of the job, the operator can indicate whether work is completed, in progress, to continue or pending, and add a report summary.
 
 | | |
 |:---:|:---:|
@@ -63,12 +77,18 @@ Review interventions and record travel, waiting, breaks, missing materials and s
 
 ### Report automatically generated and written with AI at the end of the intervention
 
+The report brings the intervention context and recorded observations into a structured document. The example below shows the report details and the beginning and end of an AI-generated summary. Reviewing the final text is an important step: names, times, observations and the status of the work should match what actually happened.
+
 **Example of an AI-generated report: report details, beginning and end of the summary**
 
 | | |
 |:---:|:---:|
 | <img src="Screenshot_20261203-220032.png" width="300" align="top" alt="Report context" /> | <img src="Screenshot_20261203-220105.png" width="300" align="top" alt="Beginning of generated summary" /> |
 | <img src="Screenshot_20261203-220117.png" width="300" align="top" alt="End of generated summary" /> |  |
+
+## Offline-first approach
+
+The application is designed for situations where a technician cannot rely on a continuous connection. The demonstration above shows a field workflow with airplane mode enabled. Offline AI functions depend on the device and the models available on it; the demonstration should not be taken as proof that every integration or feature works offline in every configuration.
 
 ## Technical overview
 
