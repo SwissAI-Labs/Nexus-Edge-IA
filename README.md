@@ -2,6 +2,8 @@
 
 # Nexus Edge IA
 
+![Swiss Made](https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge)
+
 ### Swiss-developed, sovereign field intelligence
 
 Nexus Edge IA is an Android application developed in Switzerland for intelligent intervention tracking and data capture. Designed for local and offline use, it advances a vision of sovereign, tailor-made software as an alternative to the exclusively SaaS model. It is a companion to the [Nexus IA platform](https://github.com/perezamador1234-art/Nexus-IA).
@@ -16,6 +18,36 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 - Generate an AI-written intervention report automatically when the intervention ends.
 
 ## Application previews
+
+### Intervention setup and task selection
+
+Select a client, site, team and supervisor, then choose the work to perform and start the intervention timer.
+
+<img src="Screenshot_20261204-152849.png" width="300" align="top" alt="Intervention overview" /> <img src="Screenshot_20261204-152904.png" width="300" align="top" alt="Client and intervention selection" /> <img src="Screenshot_20261204-152914.png" width="300" align="top" alt="Task selection" />
+
+### Voice notes and language assistance
+
+Capture a note and choose a correction style or translation language. On-device features depend on compatible hardware and available models.
+
+<img src="Screenshot_20261204-152924.png" width="300" align="top" alt="General note" /> <img src="Screenshot_20261204-152951.png" width="300" align="top" alt="Correction styles" /> <img src="Screenshot_20261204-152958.png" width="300" align="top" alt="Translation languages" />
+
+### Photos and on-device analysis
+
+Attach photos and documents and review image analysis before its result is added to the report.
+
+<img src="Screenshot_20261204-160957.png" width="300" align="top" alt="Photo attachment" /> <img src="Screenshot_20261204-161234.png" width="300" align="top" alt="Photo preview" /> <img src="Screenshot_20261204-161247.png" width="300" align="top" alt="Photo analysis in progress" />
+
+<img src="Screenshot_20261204-161009.png" width="300" align="top" alt="Photo analysis options" />
+
+### Intervention history and reporting
+
+Review interventions and record travel, waiting, breaks, missing materials and site issues before choosing the report status.
+
+<img src="Screenshot_20261204-153009.png" width="300" align="top" alt="Intervention history" /> <img src="Screenshot_20261204-153022.png" width="300" align="top" alt="Completed intervention" /> <img src="Screenshot_20261204-153033.png" width="300" align="top" alt="Report and approval" />
+
+<img src="Screenshot_20261204-153038.png" width="300" align="top" alt="Schedule and time" /> <img src="Screenshot_20261204-153042.png" width="300" align="top" alt="Missing materials" /> <img src="Screenshot_20261204-153052.png" width="300" align="top" alt="Site issues" />
+
+## Existing examples
 
 ### Intervention and time tracking
 <img src="markup_17223.png" width="300" alt="Intervention overview" />  <img src="markup_17226.png" width="300" align="top" alt="Intervention time tracking" />
@@ -38,6 +70,13 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 A static review of an Android source snapshot dated 16 October 2026 identified SQLCipher, Android Keystore, AES-GCM, HTTPS and libsignal, alongside BLE, WireGuard configuration and Kyber pre-key components. Their presence alone does not establish end-to-end security or prove every feature works in every configuration. Field testing remains to be completed.
 
 This repository contains [isolated Kotlin excerpts](extraits/), not the complete application or its interface source. Rights and licences for reused material should be checked before redistribution.
+
+## Technical documentation
+
+- [Technical white paper — English](Nexus_Edge_AI_Technical_White_Paper_EN.pdf)
+- [Livre blanc technique — français, V2](Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf)
+- [Technical presentation — English, V1](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf)
+- [Dossier technique — français](Nexus_Edge_IA_Dossier_Technique_FR.pdf)
 
 ## Presentations
 
