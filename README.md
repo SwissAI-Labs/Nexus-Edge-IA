@@ -17,45 +17,58 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 - Analyse images and compare before-and-after photos.
 - Generate an AI-written intervention report automatically when the intervention ends.
 
+## Offline demonstration
+
+[Watch the offline demonstration video](Nexus-Edge-offline-demo.mp4) — a field workflow shown in airplane mode.
+
 ## Application previews
 
 ### Intervention setup and task selection
 
 Select a client, site, team and supervisor, then choose the work to perform and start the intervention timer.
 
-<img src="Screenshot_20261204-152849.png" width="300" align="top" alt="Intervention overview" /> <img src="Screenshot_20261204-152904.png" width="300" align="top" alt="Client and intervention selection" /> <img src="Screenshot_20261204-152914.png" width="300" align="top" alt="Task selection" />
-
-<img src="markup_17226.png" width="300" align="top" alt="Intervention time tracking" />
+| | |
+|:---:|:---:|
+| <img src="Screenshot_20261204-152849.png" width="300" align="top" alt="Intervention overview" /> | <img src="Screenshot_20261204-152904.png" width="300" align="top" alt="Client and intervention selection" /> |
+| <img src="Screenshot_20261204-152914.png" width="300" align="top" alt="Task selection" /> | <img src="markup_17226.png" width="300" align="top" alt="Intervention time tracking" /> |
 
 ### Voice notes, AI correction and translation
 
 Capture a note and choose a correction style or translation language. On-device features depend on compatible hardware and available models.
 
-<img src="Screenshot_20261204-152924.png" width="300" align="top" alt="General note" /> <img src="Screenshot_20261204-152951.png" width="300" align="top" alt="Correction styles" /> <img src="Screenshot_20261204-152958.png" width="300" align="top" alt="Translation languages" />
-
-<img src="markup_17193.png" width="300" align="top" alt="Voice note and translation" /> <img src="Screenshot_20261203-220038.png" width="300" align="top" alt="Work, materials and unexpected events notes" /> <img src="Screenshot_20261203-220042.png" width="300" align="top" alt="Safety and intervention notes" />
+| | |
+|:---:|:---:|
+| <img src="Screenshot_20261204-152924.png" width="300" align="top" alt="General note" /> | <img src="Screenshot_20261204-152951.png" width="300" align="top" alt="Correction styles" /> |
+| <img src="Screenshot_20261204-152958.png" width="300" align="top" alt="Translation languages" /> | <img src="markup_17193.png" width="300" align="top" alt="Voice note and translation" /> |
+| <img src="Screenshot_20261203-220038.png" width="300" align="top" alt="Work, materials and unexpected events notes" /> | <img src="Screenshot_20261203-220042.png" width="300" align="top" alt="Safety and intervention notes" /> |
 
 ### Photos and on-device analysis
 
 Attach photos and documents and review image analysis before its result is added to the report.
 
-<img src="Screenshot_20261204-161234.png" width="300" align="top" alt="Photo preview" /> <img src="Screenshot_20261204-161247.png" width="300" align="top" alt="Photo analysis in progress" />
-
-<img src="Screenshot_20261204-161009.png" width="300" align="top" alt="Photo analysis options" /> <img src="markup_17194.png" width="300" align="top" alt="Photo analysis example" />
+| | |
+|:---:|:---:|
+| <img src="Screenshot_20261204-161234.png" width="300" align="top" alt="Photo preview" /> | <img src="Screenshot_20261204-161247.png" width="300" align="top" alt="Photo analysis in progress" /> |
+| <img src="Screenshot_20261204-161009.png" width="300" align="top" alt="Photo analysis options" /> | <img src="markup_17194.png" width="300" align="top" alt="Photo analysis example" /> |
 
 ### Intervention history and reporting
 
 Review interventions and record travel, waiting, breaks, missing materials and site issues before choosing the report status.
 
-<img src="Screenshot_20261204-153009.png" width="300" align="top" alt="Intervention history" /> <img src="Screenshot_20261204-153022.png" width="300" align="top" alt="Completed intervention" /> <img src="Screenshot_20261204-153033.png" width="300" align="top" alt="Report and approval" />
-
-<img src="Screenshot_20261204-153038.png" width="300" align="top" alt="Schedule and time" /> <img src="Screenshot_20261204-153042.png" width="300" align="top" alt="Missing materials" /> <img src="Screenshot_20261204-153052.png" width="300" align="top" alt="Site issues" />
+| | |
+|:---:|:---:|
+| <img src="Screenshot_20261204-153009.png" width="300" align="top" alt="Intervention history" /> | <img src="Screenshot_20261204-153022.png" width="300" align="top" alt="Completed intervention" /> |
+| <img src="Screenshot_20261204-153033.png" width="300" align="top" alt="Report and approval" /> | <img src="Screenshot_20261204-153038.png" width="300" align="top" alt="Schedule and time" /> |
+| <img src="Screenshot_20261204-153042.png" width="300" align="top" alt="Missing materials" /> | <img src="Screenshot_20261204-153052.png" width="300" align="top" alt="Site issues" /> |
 
 ### Report automatically generated and written with AI at the end of the intervention
 
 **Example of an AI-generated report: report details, beginning and end of the summary**
 
-<img src="Screenshot_20261203-220032.png" width="300" align="top" alt="Report context" /> <img src="Screenshot_20261203-220105.png" width="300" align="top" alt="Beginning of generated summary" /> <img src="Screenshot_20261203-220117.png" width="300" align="top" alt="End of generated summary" />
+| | |
+|:---:|:---:|
+| <img src="Screenshot_20261203-220032.png" width="300" align="top" alt="Report context" /> | <img src="Screenshot_20261203-220105.png" width="300" align="top" alt="Beginning of generated summary" /> |
+| <img src="Screenshot_20261203-220117.png" width="300" align="top" alt="End of generated summary" /> |  |
 
 ## Technical overview
 
