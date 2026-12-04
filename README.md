@@ -29,13 +29,13 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 
 <img src="Screenshot_20261203-220032.png" width="300" alt="Report context" /> <img src="Screenshot_20261203-220105.png" width="300" alt="Beginning of generated summary" />
 
-**End of summary and key points**
-
-<img src="Screenshot_20261203-220117.png" width="300" alt="End of generated summary" />
-
 **Examples of notes recorded during the intervention**
 
 <img src="Screenshot_20261203-220038.png" width="300" alt="Work, materials and unexpected events" /> <img src="Screenshot_20261203-220042.png" width="300" alt="Safety and intervention notes" />
+
+**End of summary and key points**
+
+<img src="Screenshot_20261203-220117.png" width="300" alt="End of generated summary" />
 
 ## Technical overview
 
