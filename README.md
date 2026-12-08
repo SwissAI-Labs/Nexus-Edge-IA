@@ -1,12 +1,12 @@
 <p align="center"><img src="nexus-logo.svg" width="130" alt="Nexus Edge logo" /></p>
 
-<h1 align="center">Nexus Edge IA</h1>
+<h1 align="center">Nexus Edge AI</h1>
 
 <p align="center"><strong>Swiss-developed field intelligence for intervention teams</strong><br />Capture. Document. Report.</p>
 
 <p align="center"><img src="https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge" alt="Swiss Made" /> <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge" alt="Android" /> <img src="https://img.shields.io/badge/Approach-Offline--first-087E8B?style=for-the-badge" alt="Offline-first approach" /></p>
 
-Nexus Edge IA is an Android application developed in Switzerland for intelligent intervention tracking and data capture. Designed for local and offline use, it advances a vision of sovereign, tailor-made software as an alternative to the exclusively SaaS model. It is a companion to the [Nexus IA platform](https://github.com/SwissAI-Labs/Nexus-IA).
+Nexus Edge AI is an Android application developed in Switzerland for intelligent intervention tracking and data capture. Designed for local and offline use, it advances a vision of sovereign, tailor-made software as an alternative to the exclusively SaaS model. It is a companion to the [Nexus AI platform](https://github.com/SwissAI-Labs/Nexus-IA).
 
 **Status:** a working Android application in development. The developer has already carried out functional tests. On-site company trials, report transmission over the Bluetooth mesh network and synchronization still need to be verified. Certain biometric identification adjustments remain to be completed.
 
@@ -16,7 +16,7 @@ Nexus Edge IA is an Android application developed in Switzerland for intelligent
 
 ## Built for work in the field
 
-Technicians often have to reconstruct an intervention from separate notes, photos and timesheets after leaving a site. Nexus Edge IA brings these elements into a single mobile workflow: identify the job, record what happens as work progresses, and assemble the information needed for a clear intervention report.
+Technicians often have to reconstruct an intervention from separate notes, photos and timesheets after leaving a site. Nexus Edge AI brings these elements into a single mobile workflow: identify the job, record what happens as work progresses, and assemble the information needed for a clear intervention report.
 
 The interface is designed around practical field actions: selecting a task, starting a timer, dictating a note, attaching a photo and recording an unexpected event. The goal is to capture context when it is fresh and make it easier to communicate the work performed, the time spent and any follow-up required.
 
@@ -31,7 +31,7 @@ The interface is designed around practical field actions: selecting a task, star
 
 See the application running in airplane mode in this device demonstration. The recording illustrates the interface and offline-oriented workflow; it is not an on-site company trial.
 
-[<img src="Screenshot_20261204-152849.png" width="220" alt="Nexus Edge IA demonstration preview" />](Nexus-Edge-offline-demo.mp4)
+[<img src="Screenshot_20261204-152849.png" width="220" alt="Nexus Edge AI demonstration preview" />](Nexus-Edge-offline-demo.mp4)
 
 **[▶ Watch the offline demonstration](Nexus-Edge-offline-demo.mp4)**
 
@@ -106,7 +106,7 @@ The application is designed for situations where a technician cannot rely on a c
 
 ## Tailored deployment and development
 
-Nexus Edge IA can be discussed as a basis for software adapted to an organisation's field work. Depending on requirements, future work could include company-specific intervention types, task lists and reporting templates; relevant languages and terminology; and connections to existing business tools. Deployment, integrations and data-handling choices would be defined and tested for each project. These adaptations are possibilities, not a claim that every integration is already available.
+Nexus Edge AI can be discussed as a basis for software adapted to an organisation's field work. Depending on requirements, future work could include company-specific intervention types, task lists and reporting templates; relevant languages and terminology; and connections to existing business tools. Deployment, integrations and data-handling choices would be defined and tested for each project. These adaptations are possibilities, not a claim that every integration is already available.
 
 ## Technical overview
 
