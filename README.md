@@ -43,10 +43,16 @@ An intervention starts with its operational context: client, site, team, supervi
 
 Keeping the task and timing information together helps relate recorded work to the right job and provides a basis for the time summary in the report.
 
-| | |
-|:---:|:---:|
-| <img src="Screenshot_20261204-152849.png" width="300" alt="Intervention overview" /><br/><sub>Intervention overview</sub> | <img src="Screenshot_20261204-152904.png" width="300" alt="Client and intervention selection" /><br/><sub>Client and intervention selection</sub> |
-| <img src="Screenshot_20261204-152914.png" width="300" alt="Task selection" /><br/><sub>Task selection</sub> | <img src="markup_17226.png" width="300" alt="Intervention time tracking" /><br/><sub>Intervention time tracking</sub> |
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152849.png" height="480" alt="Intervention overview" /><br/><sub>Intervention overview</sub></td>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152904.png" height="480" alt="Client and intervention selection" /><br/><sub>Client and intervention selection</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152914.png" height="480" alt="Task selection" /><br/><sub>Task selection</sub></td>
+<td width="50%" align="center" valign="top"><img src="markup_17226.png" height="480" alt="Intervention time tracking" /><br/><sub>Intervention time tracking</sub></td>
+</tr>
+</table>
 
 ### Voice notes, AI correction and translation
 
@@ -54,11 +60,20 @@ Field notes can be entered or dictated while the work is being carried out. The 
 
 Correction styles offer different levels of editing, from light spelling and phrasing adjustments to a more structured version. Translation options include English, French, German and Spanish. The operator remains responsible for checking that the resulting wording accurately reflects the work. On-device features depend on compatible hardware and available models.
 
-| | |
-|:---:|:---:|
-| <img src="Screenshot_20261204-152924.png" width="300" alt="General note" /><br/><sub>General note</sub> | <img src="Screenshot_20261204-152951.png" width="300" alt="Correction styles" /><br/><sub>Correction styles</sub> |
-| <img src="Screenshot_20261204-152958.png" width="300" alt="Translation languages" /><br/><sub>Translation languages</sub> | <img src="markup_17193.png" width="300" alt="Voice note and translation" /><br/><sub>Voice note and translation</sub> |
-| <img src="Screenshot_20261203-220038.png" width="300" alt="Work, materials and unexpected events notes" /><br/><sub>Work, materials and unexpected events notes</sub> | <img src="Screenshot_20261203-220042.png" width="300" alt="Safety and intervention notes" /><br/><sub>Safety and intervention notes</sub> |
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152924.png" height="480" alt="General note" /><br/><sub>General note</sub></td>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152951.png" height="480" alt="Correction styles" /><br/><sub>Correction styles</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152958.png" height="480" alt="Translation languages" /><br/><sub>Translation languages</sub></td>
+<td width="50%" align="center" valign="top"><img src="markup_17193.png" height="480" alt="Voice note and translation" /><br/><sub>Voice note and translation</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220038.png" height="480" alt="Work, materials and unexpected events notes" /><br/><sub>Work, materials and unexpected events notes</sub></td>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220042.png" height="480" alt="Safety and intervention notes" /><br/><sub>Safety and intervention notes</sub></td>
+</tr>
+</table>
 
 ### Photos and on-device analysis
 
@@ -66,10 +81,16 @@ Photos and documents add visual evidence to an intervention: a technician can at
 
 The example below illustrates the sequence from the attached photo to analysis in progress. Image interpretation should be reviewed in context, especially when details are unclear or the finding affects a technical decision.
 
-| | |
-|:---:|:---:|
-| <img src="Screenshot_20261204-161234.png" width="300" alt="Photo preview" /><br/><sub>Photo preview</sub> | <img src="Screenshot_20261204-161247.png" width="300" alt="Photo analysis in progress" /><br/><sub>Photo analysis in progress</sub> |
-| <img src="Screenshot_20261204-161009.png" width="300" alt="Photo analysis options" /><br/><sub>Photo analysis options</sub> | <img src="markup_17194.png" width="300" alt="Photo analysis example" /><br/><sub>Photo analysis example</sub> |
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-161234.png" height="480" alt="Photo preview" /><br/><sub>Photo preview</sub></td>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-161247.png" height="480" alt="Photo analysis in progress" /><br/><sub>Photo analysis in progress</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-161009.png" height="480" alt="Photo analysis options" /><br/><sub>Photo analysis options</sub></td>
+<td width="50%" align="center" valign="top"><img src="markup_17194.png" height="480" alt="Photo analysis example" /><br/><sub>Photo analysis example</sub></td>
+</tr>
+</table>
 
 ### Intervention history and reporting
 
@@ -77,11 +98,20 @@ The report workflow brings operational details together beyond the work itself. 
 
 The intervention history provides access to previous records. At the end of the job, the operator can indicate whether work is completed, in progress, to continue or pending, and add a report summary.
 
-| | |
-|:---:|:---:|
-| <img src="Screenshot_20261204-153009.png" width="300" alt="Intervention history" /><br/><sub>Intervention history</sub> | <img src="Screenshot_20261204-153022.png" width="300" alt="Completed intervention" /><br/><sub>Completed intervention</sub> |
-| <img src="Screenshot_20261204-153033.png" width="300" alt="Report and approval" /><br/><sub>Report and approval</sub> | <img src="Screenshot_20261204-153038.png" width="300" alt="Schedule and time" /><br/><sub>Schedule and time</sub> |
-| <img src="Screenshot_20261204-153042.png" width="300" alt="Missing materials" /><br/><sub>Missing materials</sub> | <img src="Screenshot_20261204-153052.png" width="300" alt="Site issues" /><br/><sub>Site issues</sub> |
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153009.png" height="480" alt="Intervention history" /><br/><sub>Intervention history</sub></td>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153022.png" height="480" alt="Completed intervention" /><br/><sub>Completed intervention</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153033.png" height="480" alt="Report and approval" /><br/><sub>Report and approval</sub></td>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153038.png" height="480" alt="Schedule and time" /><br/><sub>Schedule and time</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153042.png" height="480" alt="Missing materials" /><br/><sub>Missing materials</sub></td>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153052.png" height="480" alt="Site issues" /><br/><sub>Site issues</sub></td>
+</tr>
+</table>
 
 ### Report automatically generated and written with AI at the end of the intervention
 
@@ -89,10 +119,16 @@ The report brings the intervention context and recorded observations into a stru
 
 **Example of an AI-generated report: report details, beginning and end of the summary**
 
-| | |
-|:---:|:---:|
-| <img src="Screenshot_20261203-220032.png" width="300" alt="Report context" /><br/><sub>Report context</sub> | <img src="Screenshot_20261203-220105.png" width="300" alt="Beginning of generated summary" /><br/><sub>Beginning of generated summary</sub> |
-| <img src="Screenshot_20261203-220117.png" width="300" alt="End of generated summary" /><br/><sub>End of generated summary</sub> |  |
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220032.png" height="480" alt="Report context" /><br/><sub>Report context</sub></td>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220105.png" height="480" alt="Beginning of generated summary" /><br/><sub>Beginning of generated summary</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220117.png" height="480" alt="End of generated summary" /><br/><sub>End of generated summary</sub></td>
+<td width="50%" align="center" valign="top"></td>
+</tr>
+</table>
 
 ## Offline-first approach
 
