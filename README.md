@@ -31,9 +31,9 @@ The interface is designed around practical field actions: selecting a task, star
 
 See the application running in airplane mode in this device demonstration. The recording illustrates the interface and offline-oriented workflow; it is not an on-site company trial.
 
-[<img src="Screenshot_20261204-152849.png" width="220" alt="Nexus Edge AI demonstration preview" />](Nexus-Edge-offline-demo.mp4)
+[<img src="Screenshot_20261204-152849.png" width="220" alt="Nexus Edge AI demonstration preview" />](demo2_compresse.mp4)
 
-**[▶ Watch the offline demonstration](Nexus-Edge-offline-demo.mp4)**
+**[▶ Watch the offline demonstration](demo2_compresse.mp4)**
 
 ## Application previews
 
