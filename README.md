@@ -2,40 +2,95 @@
 
 <h1 align="center">Nexus Edge AI</h1>
 
-<p align="center"><strong>Swiss-developed field intelligence for intervention teams</strong><br />Capture. Document. Report.</p>
+<p align="center"><strong>Swiss-developed industrial intelligence, built for the field.</strong><br />Capture. Document. Report.</p>
 
-<p align="center"><img src="https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge" alt="Swiss Made" /> <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge" alt="Android" /> <img src="https://img.shields.io/badge/Approach-Offline--first-087E8B?style=for-the-badge" alt="Offline-first approach" /></p>
+<p align="center"><img src="https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge" alt="Swiss Made" /> <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge" alt="Android" /> <img src="https://img.shields.io/badge/Approach-Offline--first-087E8B?style=for-the-badge" alt="Offline-first" /></p>
 
-Nexus Edge AI is an Android application developed in Switzerland for intelligent intervention tracking and data capture. Designed for local and offline use, it advances a vision of sovereign, tailor-made software as an alternative to the exclusively SaaS model. It is a companion to the [Nexus AI platform](https://github.com/SwissAI-Labs/Nexus-IA).
+<p align="center"><a href="demo2_compresse.mp4"><strong>Watch the offline demonstration</strong></a> · <a href="#technical-documentation">Technical documentation</a> · <a href="#project-status-and-next-steps">Validation status</a> · <a href="#contact">Contact</a></p>
 
-**Status:** a working Android application in development. The developer has already carried out functional tests. On-site company trials, report transmission over the Bluetooth mesh network and synchronization still need to be verified. Certain biometric identification adjustments remain to be completed.
+## Executive overview
 
-**For field teams:** intervention time tracking · voice notes and AI-assisted text · photos and documents · reports · offline-oriented use.
+Industrial technicians often reconstruct interventions from fragmented notes, photographs and timesheets. Connectivity may be unreliable, and sensitive operational information requires careful handling.
 
-[Watch the demonstration](#offline-demonstration) · [Project status](#project-status-and-next-steps) · [Technical documents](#technical-documentation) · [Contact](#contact)
+Nexus Edge AI is a working Android application in development that brings intervention tracking, multimodal capture and AI-assisted reporting into one mobile workflow. Its offline-first approach is designed to support work where continuous cloud connectivity cannot be assumed.
 
-## Built for work in the field
+| Design priority | Practical purpose |
+| --- | --- |
+| On-device AI | Assist with text correction, translation and image analysis on compatible devices. |
+| Offline-first workflow | Capture work and prepare reports without relying on a continuous connection. |
+| Human review | Keep the technician responsible for technical observations and report accuracy. |
+| Industrial adaptability | Provide a basis for company-specific workflows and future enterprise integration. |
 
-Technicians often have to reconstruct an intervention from separate notes, photos and timesheets after leaving a site. Nexus Edge AI brings these elements into a single mobile workflow: identify the job, record what happens as work progresses, and assemble the information needed for a clear intervention report.
-
-The interface is designed around practical field actions: selecting a task, starting a timer, dictating a note, attaching a photo and recording an unexpected event. The goal is to capture context when it is fresh and make it easier to communicate the work performed, the time spent and any follow-up required.
-
-## Field workflows
-
-- Track intervention and task time.
-- Record voice notes, correct and translate text offline, subject to device and model availability.
-- Analyse images and compare before-and-after photos.
-- Generate an AI-written intervention report automatically when the intervention ends.
+**Development status:** functional developer tests and an airplane-mode device demonstration are available. Company field trials, Bluetooth mesh report transmission, synchronization and remaining biometric adjustments still require validation.
 
 ## Offline demonstration
 
-See the application running in airplane mode in this device demonstration. The recording illustrates the interface and offline-oriented workflow; it is not an on-site company trial.
+[<img src="Screenshot_20261204-152849.png" width="220" alt="Nexus Edge AI running on an Android device" />](demo2_compresse.mp4)
 
-[<img src="Screenshot_20261204-152849.png" width="220" alt="Nexus Edge AI demonstration preview" />](demo2_compresse.mp4)
+**[▶ Watch the application running in airplane mode](demo2_compresse.mp4)**
 
-**[▶ Watch the offline demonstration](demo2_compresse.mp4)**
+This is a device demonstration, not an independent field trial or proof of offline operation for every integration.
 
-## Application previews
+## From intervention to report
+
+| 01 — Capture | 02 — Document | 03 — Assist | 04 — Report |
+| --- | --- | --- | --- |
+| Select job and track time | Record notes, photos and events | Correct, translate and analyse | Generate and review the report |
+
+<table>
+<tr>
+<td width="25%" align="center"><img src="Screenshot_20261204-152849.png" width="210" alt="Intervention overview" /><br/><sub>Intervention</sub></td>
+<td width="25%" align="center"><img src="markup_17193.png" width="210" alt="Voice notes and translation" /><br/><sub>Voice and text</sub></td>
+<td width="25%" align="center"><img src="Screenshot_20261204-161247.png" width="210" alt="Image analysis in progress" /><br/><sub>Visual analysis</sub></td>
+<td width="25%" align="center"><img src="Screenshot_20261203-220105.png" width="210" alt="Generated report summary" /><br/><sub>AI-assisted report</sub></td>
+</tr>
+</table>
+
+## Industrial applications
+
+| Environment | Potential operational value |
+| --- | --- |
+| Industrial maintenance | Document equipment observations, work performed and follow-up actions. |
+| Construction and installation | Record task durations, site constraints and additional work. |
+| Field service | Consolidate intervention evidence and reduce duplicate data entry. |
+| Technical operations | Support handovers and consistent reporting across teams. |
+
+These are intended applications, not claims of measured customer outcomes or certified safety functions.
+
+## Technical documentation
+
+For reviewers and engineering teams, the following documents provide the technical context, proposed architecture and validation objectives.
+
+| Document | English | Français |
+| --- | --- | --- |
+| Technical white paper | [Read PDF](Nexus_Edge_AI_Technical_White_Paper_EN.pdf) | [Read V2 — 28 pages](Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf) · [Download full PDF](https://raw.githubusercontent.com/SwissAI-Labs/Nexus-Edge-IA/main/Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf) |
+| Technical presentation | [English](NexusEdge-Technical-Presentation.pdf) | [Français](NexusEdge-Presentation-Technique.pdf) |
+| Functional and technical dossier | [English](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf) | [Français](Nexus_Edge_IA_Dossier_Technique_FR.pdf) |
+
+The French V2 contains 26 chapters across 28 pages. If the GitHub preview is incomplete, download the full PDF. Proposed performance thresholds in the white paper are not measured benchmarks.
+
+## Project status and next steps
+
+| Area | Evidence or next milestone |
+| --- | --- |
+| Android application | Working application; developer functional tests reported. |
+| Offline workflow | Device demonstration in airplane mode. |
+| Embedded AI | Gemini Nano multimodal is the declared test model; capabilities depend on the device and runtime. |
+| Bluetooth mesh and synchronization | Report transmission and synchronization remain to be verified. |
+| Biometric identification | Remaining adjustments to complete. |
+| Industrial deployment | Company field trial and reproducible performance and security validation remain ahead. |
+
+## Technical overview
+
+The public white paper describes reference architecture and proposed engineering controls. A reported static review dated 16 October 2026 identified security-related components in an Android source snapshot; their presence alone does not establish correct integration or end-to-end security. This repository contains [isolated Kotlin excerpts](extraits/), not the complete application source.
+
+Nexus Edge AI is a companion to the distinct [Nexus AI enterprise platform](https://github.com/SwissAI-Labs/Nexus-IA). Future adaptations may include company-specific task lists, terminology, reporting templates and enterprise integrations, subject to requirements and validation.
+
+## Detailed application previews
+
+<details>
+<summary>Explore the complete application walkthrough and screenshots</summary>
+
 
 ### Intervention setup and task selection
 
@@ -130,36 +185,13 @@ The report brings the intervention context and recorded observations into a stru
 </tr>
 </table>
 
-## Offline-first approach
 
-The application is designed for situations where a technician cannot rely on a continuous connection. The demonstration above shows a field workflow with airplane mode enabled. Offline AI functions depend on the device and the models available on it; the demonstration should not be taken as proof that every integration or feature works offline in every configuration.
-
-## Project status and next steps
-
-- **Working application:** the developer reports that core functionality has already been tested; the demonstration above shows the app running on a device.
-- **To verify:** report transmission over the Bluetooth mesh network and subsequent synchronization. These should be checked with representative devices and network conditions.
-- **Field validation:** a future trial with a company, on a real site, will assess the workflow in operational conditions. Biometric identification adjustments also remain to be completed.
-
-## Tailored deployment and development
-
-Nexus Edge AI can be discussed as a basis for software adapted to an organisation's field work. Depending on requirements, future work could include company-specific intervention types, task lists and reporting templates; relevant languages and terminology; and connections to existing business tools. Deployment, integrations and data-handling choices would be defined and tested for each project. These adaptations are possibilities, not a claim that every integration is already available.
-
-## Technical overview
-
-A static review of an Android source snapshot dated 16 October 2026 identified SQLCipher, Android Keystore, AES-GCM, HTTPS and libsignal, alongside BLE, WireGuard configuration and Kyber pre-key components. Their presence alone does not establish end-to-end security or prove every feature works in every configuration. Field testing remains to be completed.
-
-This repository contains [isolated Kotlin excerpts](extraits/), not the complete application or its interface source. Rights and licences for reused material should be checked before redistribution.
-
-## Technical documentation
-
-| Document | English | Français |
-| --- | --- | --- |
-| Technical white paper / Livre blanc | [English](Nexus_Edge_AI_Technical_White_Paper_EN.pdf) | [Français](Nexus_Edge_AI_Technical_White_Paper_FR_V2.pdf) |
-| Technical presentation / Présentation technique | [English](NexusEdge-Technical-Presentation.pdf) | [Français](NexusEdge-Presentation-Technique.pdf) |
-| Functional and technical presentation / Dossier fonctionnel et technique | [English](Nexus_Edge_AI_Technical_Presentation_EN_V1.pdf) | [Français](Nexus_Edge_IA_Dossier_Technique_FR.pdf) |
+</details>
 
 ## Contact
 
-**Amador Perez** · [Perezamador1234@gmail.com](mailto:Perezamador1234@gmail.com)
+**Amador Perez · SwissAI-Labs · Switzerland**
 
-Interested in a field trial or an application adapted to your organisation? Contact Amador to discuss your needs, operating environment and the next steps for a company trial.
+Developed from an industrial perspective, with a focus on practical field workflows and sovereign, locally operated software.
+
+For field trials, technical discussions or company-specific adaptations: [Perezamador1234@gmail.com](mailto:Perezamador1234@gmail.com).
