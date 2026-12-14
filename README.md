@@ -86,105 +86,112 @@ The public white paper describes reference architecture and proposed engineering
 
 Nexus Edge AI is a companion to the distinct [Nexus AI enterprise platform](https://github.com/SwissAI-Labs/Nexus-IA). Future adaptations may include company-specific task lists, terminology, reporting templates and enterprise integrations, subject to requirements and validation.
 
-## Detailed application previews
+## Complete application walkthrough
 
-Explore the complete application walkthrough and screenshots.
+The following original application screenshots illustrate the field workflow in detail, from job selection to the AI-assisted intervention report. Each screen is accompanied by an explanation of its role and practical relevance. All examples are displayed directly below.
 
+### 01 — Intervention setup and time tracking
 
-### Intervention setup and task selection
-
-An intervention starts with its operational context: client, site, team, supervisor and type of work. The technician can select activities such as preparation, assembly, inspection or waiting and use the timer to track the intervention as it unfolds.
-
-Keeping the task and timing information together helps relate recorded work to the right job and provides a basis for the time summary in the report.
+Every intervention begins with a defined operational context. The technician selects the client, site and work activity, then records time as the job progresses. This connects the eventual report to the actual work rather than requiring the operator to reconstruct it afterwards.
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152849.png" height="480" alt="Intervention overview" /><br/><sub>Intervention overview</sub></td>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152904.png" height="480" alt="Client and intervention selection" /><br/><sub>Client and intervention selection</sub></td>
+<td width="50%" align="center" valign="top"><strong>Select the intervention</strong><br/><br/><img src="Screenshot_20261204-152849.png" height="480" alt="Intervention overview" /><br/><br/><sub>The intervention overview provides a starting point for the field workflow.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Identify the client and job</strong><br/><br/><img src="Screenshot_20261204-152904.png" height="480" alt="Client and intervention selection" /><br/><br/><sub>Client and intervention selection associates the work with its operational context.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152914.png" height="480" alt="Task selection" /><br/><sub>Task selection</sub></td>
-<td width="50%" align="center" valign="top"><img src="markup_17226.png" height="480" alt="Intervention time tracking" /><br/><sub>Intervention time tracking</sub></td>
+<td width="50%" align="center" valign="top"><strong>Choose the work activity</strong><br/><br/><img src="Screenshot_20261204-152914.png" height="480" alt="Task selection" /><br/><br/><sub>Task selection distinguishes activities such as preparation, assembly and inspection.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Track intervention time</strong><br/><br/><img src="markup_17226.png" height="480" alt="Intervention time tracking" /><br/><br/><sub>Time tracking provides the basis for documenting the duration of work.</sub></td>
 </tr>
 </table>
 
-### Voice notes, AI correction and translation
+**Operational perspective:** A structured record of the job and its duration can support handovers and time reporting.
 
-Field notes can be entered or dictated while the work is being carried out. The note interface brings together the text, audio controls, AI correction and translation, so an observation can be captured and refined without losing its context.
+---
 
-Correction styles offer different levels of editing, from light spelling and phrasing adjustments to a more structured version. Translation options include English, French, German and Spanish. The operator remains responsible for checking that the resulting wording accurately reflects the work. On-device features depend on compatible hardware and available models.
+### 02 — Voice notes, correction and translation
+
+Technicians can capture observations while working, using written or dictated notes. AI-assisted editing and translation are designed to make technical information easier to communicate while leaving the operator responsible for the accuracy of the final wording.
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152924.png" height="480" alt="General note" /><br/><sub>General note</sub></td>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152951.png" height="480" alt="Correction styles" /><br/><sub>Correction styles</sub></td>
+<td width="50%" align="center" valign="top"><strong>Capture an observation</strong><br/><br/><img src="Screenshot_20261204-152924.png" height="480" alt="General note" /><br/><br/><sub>The general note screen brings observation capture and editing together.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Choose an editing style</strong><br/><br/><img src="Screenshot_20261204-152951.png" height="480" alt="Correction styles" /><br/><br/><sub>Correction styles allow different degrees of rewriting, from light corrections to more structured text.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-152958.png" height="480" alt="Translation languages" /><br/><sub>Translation languages</sub></td>
-<td width="50%" align="center" valign="top"><img src="markup_17193.png" height="480" alt="Voice note and translation" /><br/><sub>Voice note and translation</sub></td>
+<td width="50%" align="center" valign="top"><strong>Select a translation language</strong><br/><br/><img src="Screenshot_20261204-152958.png" height="480" alt="Translation languages" /><br/><br/><sub>English, French, German and Spanish are offered in the translation interface.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Dictate and translate</strong><br/><br/><img src="markup_17193.png" height="480" alt="Voice note and translation" /><br/><br/><sub>Voice capture and translation support communication across multilingual teams.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220038.png" height="480" alt="Work, materials and unexpected events notes" /><br/><sub>Work, materials and unexpected events notes</sub></td>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220042.png" height="480" alt="Safety and intervention notes" /><br/><sub>Safety and intervention notes</sub></td>
+<td width="50%" align="center" valign="top"><strong>Record work and unexpected events</strong><br/><br/><img src="Screenshot_20261203-220038.png" height="480" alt="Work, materials and unexpected events notes" /><br/><br/><sub>Dedicated notes help distinguish work performed, materials and unexpected events.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Document safety observations</strong><br/><br/><img src="Screenshot_20261203-220042.png" height="480" alt="Safety and intervention notes" /><br/><br/><sub>Safety and intervention notes preserve operational context for subsequent review.</sub></td>
 </tr>
 </table>
 
-### Photos and on-device analysis
+**Operational perspective:** Capture information close to the moment it occurs, then review it before reporting. Local AI capabilities depend on compatible hardware and models.
 
-Photos and documents add visual evidence to an intervention: a technician can attach an image, open it and request AI analysis. The progress screen identifies the selected analysis and indicates that its result will be checked before inclusion in the report.
+---
 
-The example below illustrates the sequence from the attached photo to analysis in progress. Image interpretation should be reviewed in context, especially when details are unclear or the finding affects a technical decision.
+### 03 — Photos and multimodal AI
+
+Photographs provide visual context alongside written observations. The operator can open an attached image, choose an analysis action and review the resulting interpretation. The declared test model is Gemini Nano multimodal.
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-161234.png" height="480" alt="Photo preview" /><br/><sub>Photo preview</sub></td>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-161247.png" height="480" alt="Photo analysis in progress" /><br/><sub>Photo analysis in progress</sub></td>
+<td width="50%" align="center" valign="top"><strong>Inspect the attached photo</strong><br/><br/><img src="Screenshot_20261204-161234.png" height="480" alt="Photo preview" /><br/><br/><sub>The photo preview lets the operator inspect the visual evidence.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Follow analysis progress</strong><br/><br/><img src="Screenshot_20261204-161247.png" height="480" alt="Photo analysis in progress" /><br/><br/><sub>The progress screen communicates that an analysis is underway.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-161009.png" height="480" alt="Photo analysis options" /><br/><sub>Photo analysis options</sub></td>
-<td width="50%" align="center" valign="top"><img src="markup_17194.png" height="480" alt="Photo analysis example" /><br/><sub>Photo analysis example</sub></td>
+<td width="50%" align="center" valign="top"><strong>Choose an analysis option</strong><br/><br/><img src="Screenshot_20261204-161009.png" height="480" alt="Photo analysis options" /><br/><br/><sub>Analysis options allow the operator to select the relevant action.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Review an analysis example</strong><br/><br/><img src="markup_17194.png" height="480" alt="Photo analysis example" /><br/><br/><sub>The example illustrates how AI-assisted interpretation can complement an observation.</sub></td>
 </tr>
 </table>
 
-### Intervention history and reporting
+**Operational perspective:** Visual analysis is an aid to documentation, not a certified technical diagnosis. Findings require human review.
 
-The report workflow brings operational details together beyond the work itself. It includes travel, waiting and breaks, as well as missing tools or supplies, site issues and safety information. These details help explain delays and make the conditions of an intervention visible to the people reviewing it.
+---
 
-The intervention history provides access to previous records. At the end of the job, the operator can indicate whether work is completed, in progress, to continue or pending, and add a report summary.
+### 04 — Intervention history and operational reporting
+
+The application records more than the technical task itself. Travel, waiting, breaks, missing materials and site constraints can all influence an intervention. Bringing these elements together helps explain the circumstances of the work and supports a more complete report.
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153009.png" height="480" alt="Intervention history" /><br/><sub>Intervention history</sub></td>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153022.png" height="480" alt="Completed intervention" /><br/><sub>Completed intervention</sub></td>
+<td width="50%" align="center" valign="top"><strong>Consult intervention history</strong><br/><br/><img src="Screenshot_20261204-153009.png" height="480" alt="Intervention history" /><br/><br/><sub>Previous interventions remain accessible through the history interface.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Review a completed intervention</strong><br/><br/><img src="Screenshot_20261204-153022.png" height="480" alt="Completed intervention" /><br/><br/><sub>The completed intervention screen illustrates the recorded job status.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153033.png" height="480" alt="Report and approval" /><br/><sub>Report and approval</sub></td>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153038.png" height="480" alt="Schedule and time" /><br/><sub>Schedule and time</sub></td>
+<td width="50%" align="center" valign="top"><strong>Prepare and approve the report</strong><br/><br/><img src="Screenshot_20261204-153033.png" height="480" alt="Report and approval" /><br/><br/><sub>The report and approval interface supports review of the intervention record.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Review schedule and time</strong><br/><br/><img src="Screenshot_20261204-153038.png" height="480" alt="Schedule and time" /><br/><br/><sub>Schedule and time information helps explain the allocation of working time.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153042.png" height="480" alt="Missing materials" /><br/><sub>Missing materials</sub></td>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261204-153052.png" height="480" alt="Site issues" /><br/><sub>Site issues</sub></td>
+<td width="50%" align="center" valign="top"><strong>Record missing materials</strong><br/><br/><img src="Screenshot_20261204-153042.png" height="480" alt="Missing materials" /><br/><br/><sub>Missing materials can be documented as a factor affecting progress.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Document site issues</strong><br/><br/><img src="Screenshot_20261204-153052.png" height="480" alt="Site issues" /><br/><br/><sub>Site issues can be recorded alongside the work performed.</sub></td>
 </tr>
 </table>
 
-### Report automatically generated and written with AI at the end of the intervention
+**Operational perspective:** The intended benefit is a clearer operational record for technicians and supervisors, including factors that may explain delays.
 
-The report brings the intervention context and recorded observations into a structured document. The example below shows the report details and the beginning and end of an AI-generated summary. Reviewing the final text is an important step: names, times, observations and the status of the work should match what actually happened.
+---
 
-**Example of an AI-generated report: report details, beginning and end of the summary**
+### 05 — Automatically generated intervention report
+
+At the end of an intervention, Nexus Edge AI is designed to generate an AI-written report from the recorded context and observations. The following three screenshots illustrate the report details and the beginning and end of a generated summary.
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220032.png" height="480" alt="Report context" /><br/><sub>Report context</sub></td>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220105.png" height="480" alt="Beginning of generated summary" /><br/><sub>Beginning of generated summary</sub></td>
+<td width="50%" align="center" valign="top"><strong>Review report context</strong><br/><br/><img src="Screenshot_20261203-220032.png" height="480" alt="Report context" /><br/><br/><sub>The report context identifies the intervention to which the summary belongs.</sub></td>
+<td width="50%" align="center" valign="top"><strong>Read the generated summary</strong><br/><br/><img src="Screenshot_20261203-220105.png" height="480" alt="Beginning of generated summary" /><br/><br/><sub>The opening of the generated summary illustrates how recorded information is organised into prose.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="Screenshot_20261203-220117.png" height="480" alt="End of generated summary" /><br/><sub>End of generated summary</sub></td>
-<td width="50%" align="center" valign="top"></td>
+<td width="50%" align="center" valign="top"><strong>Review the end of the report</strong><br/><br/><img src="Screenshot_20261203-220117.png" height="480" alt="End of generated summary" /><br/><br/><sub>The final portion illustrates the continuation and conclusion of the generated report.</sub></td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
+**Operational perspective:** The operator must verify names, times, technical facts and work status before approving or sharing the report. The screenshots demonstrate the interface, not independently measured report quality.
 
+---
 
 ## Contact
 
