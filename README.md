@@ -88,8 +88,7 @@ Nexus Edge AI is a companion to the distinct [Nexus AI enterprise platform](http
 
 ## Detailed application previews
 
-<details>
-<summary>Explore the complete application walkthrough and screenshots</summary>
+Explore the complete application walkthrough and screenshots.
 
 
 ### Intervention setup and task selection
@@ -186,7 +185,6 @@ The report brings the intervention context and recorded observations into a stru
 </table>
 
 
-</details>
 
 ## Contact
 
