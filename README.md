@@ -1,10 +1,10 @@
-<p align="center"><img src="nexus-logo.svg" width="130" alt="Nexus Edge logo" /></p>
+<h1 align="center">
+  <img src="docs/figures/nexus-header.svg" width="100%" alt="Nexus Edge AI — Capture. Document. Report." />
+</h1>
 
-<h1 align="center">Nexus Edge AI</h1>
-
-<p align="center"><strong>Swiss-developed industrial intelligence, built for the field.</strong><br />Capture. Document. Report.</p>
-
-<p align="center"><img src="https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge" alt="Swiss Made" /> <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge" alt="Android" /> <img src="https://img.shields.io/badge/Approach-Offline--first-087E8B?style=for-the-badge" alt="Offline-first" /></p>
+<p align="center">
+  <strong>Swiss-developed industrial intelligence, built for the field.</strong> &nbsp; · &nbsp; Android &nbsp; · &nbsp; Offline-first
+</p>
 
 <p align="center"><a href="demo2_compresse.mp4"><strong>Watch the offline demonstration</strong></a> · <a href="#technical-documentation">Technical documentation</a> · <a href="#project-status-and-next-steps">Validation status</a> · <a href="#contact">Contact</a></p>
 

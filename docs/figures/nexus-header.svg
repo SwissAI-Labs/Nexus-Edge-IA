@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 238" width="1080" height="238" role="img" aria-labelledby="name motto">
+  <title id="name">Nexus Edge AI</title>
+  <desc id="motto">SwissAI-Labs. Capture. Document. Report.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.3">
+      <stop stop-color="#0d1824"/>
+      <stop offset="1" stop-color="#112c39"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#207074" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#15545d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.15" fill="#7ae1d4" opacity=".2"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="1080" height="238" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1080" height="238" fill="url(#bg)"/>
+    <circle cx="896" cy="119" r="246" fill="url(#aura)"/>
+    <path d="M686 0H1080V238H686Z" fill="url(#grid)"/>
+    <g transform="translate(896 119)" fill="none" stroke="#70d3c7">
+      <!-- Terrain contours frame the field of view. -->
+      <g stroke-width="1.2" opacity=".24">
+        <path d="M-194 48C-146 33-187-17-142-37S-124-104-190-100"/>
+        <path d="M-208 76C-126 58-175-6-129-24S-92-102-134-117L-160-130"/>
+        <path d="M-221 107C-112 92-148 11-117-9S-79-68-81-86Q-83-120-44-135"/>
+        <path d="M-165 140C-84 97-117 47-81 27S-38-26-47-56Q-59-95-9-118"/>
+        <path d="M-127 140C-78 108-94 56-42 45S17 6 3-44Q-9-76 35-134"/>
+        <path d="M-80 141C-60 76-2 112 36 61S20-11 46-62Q54-82 87-135"/>
+        <path d="M-54 141C-20 98 31 135 67 79S46-13 97-59S146-93 143-140"/>
+        <path d="M29 140C78 113 103 112 99 54S97-10 142-37Q190-60 166-134"/>
+        <path d="M69 145C140 119 108 45 133 14S196-3 207-74"/>
+        <path d="M99 159C171 122 129 62 168 37Q189 30 207 14"/>
+        <path d="M129 149C194 110 149 70 205 59"/>
+      </g>
+      <rect x="-84" y="-84" width="168" height="168" rx="17" fill="#102633" fill-opacity=".94" stroke-opacity=".28"/>
+      <path d="M-84-49V-67Q-84-84-67-84H-49M49-84H67Q84-84 84-67V-49M84 49V67Q84 84 67 84H49M-49 84H-67Q-84 84-84 67V49" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M-106 0H-68M68 0H106M0-106V-68M0 68V106" stroke-width="1.6"/>
+      <path d="M-12-84V-78M12-84V-78M-12 84V78M12 84V78M-84-12H-78M-84 12H-78M84-12H78M84 12H78" stroke-width="1.5" opacity=".76"/>
+      <circle r="63" stroke-opacity=".42" stroke-dasharray="2 6"/>
+      <path d="M-171-3H-161M-166-8V2M135 74H145M140 69V79" stroke-width="1.6"/>
+    </g>
+    <!-- Existing Nexus mark, in the coordinates of nexus-logo.svg. -->
+    <g transform="translate(818 39) scale(4)">
+      <g transform="translate(8 8)"><path fill="#73D4C5" d="M9,0 L23,8 L23,19 L15,24 L8,20 L8,12 L13,15 L13,18 L18,15 L18,10 L5,3 Z"/><path fill="#63CABB" d="M0,7 L5,4 L16,10 L16,16 L5,10 L5,22 L0,19 Z"/><path fill="#98E1D6" d="M9,0 L23,8 L18,10 L5,3 Z"/></g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(48 39)">
+        <rect width="24" height="24" fill="#e33445" rx="4"/>
+        <path fill="#fff" d="M9.5 4.5h5v5h5v5h-5v5h-5v-5h-5v-5h5Z"/>
+      </g>
+      <text x="85" y="59" font-size="21" font-weight="700" fill="#8dded2" letter-spacing="2.4">SwissAI-Labs</text>
+      <text x="45" y="137" font-size="67" font-weight="700" fill="#f5f9fc" letter-spacing="-2.1">Nexus Edge AI</text>
+      <text x="48" y="192" font-size="28" fill="#c0d4df">Capture. Document. Report.</text>
+    </g>
+  </g>
+</svg>
